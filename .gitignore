@@ -1,0 +1,10 @@
+# Visual Studio Specific
+.vs/
+out/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.db
+*.opendb
